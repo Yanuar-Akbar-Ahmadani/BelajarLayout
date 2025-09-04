@@ -14,7 +14,7 @@
         android:textSize="16sp"
         android:textColor="#BB86FC"
         android:layout_alignParentTop="true"
-        android:layout_marginTop="12dp" />
+        android:layout_marginTop="17dp" />
 
 
     <TextView
@@ -25,7 +25,7 @@
         android:textSize="16sp"
         android:textColor="#03DAC5"
         android:layout_below="@id/jadwal_senin"
-        android:layout_marginTop="12dp" />
+        android:layout_marginTop="17dp" />
 
 
     <TextView
